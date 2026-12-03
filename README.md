@@ -62,15 +62,6 @@ Monitoring infrastructure performance, collecting logs and metrics, configuring 
   <img src="https://skillicons.dev/icons?i=aws,terraform,ansible,docker,github,githubactions" alt="Technology Stack"/>
 </p>
 
-- **Cloud Provider:** AWS
-- **Infrastructure as Code:** Terraform
-- **Image Building:** Packer
-- **Configuration Management:** Ansible
-- **CI/CD:** GitHub Actions
-- **Monitoring & Observability:** Amazon CloudWatch
-
----
-
 <div align="center">
 
 **Built as a hands-on journey into production-style cloud infrastructure and DevOps engineering.**
