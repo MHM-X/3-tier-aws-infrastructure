@@ -1,6 +1,9 @@
 #!/bin/bash
 set -euo pipefail
 
+IMAGE_TAG="${1:-v1}"
+export IMAGE_TAG
+
 SECRET_JSON=$(aws secretsmanager get-secret-value \
   --secret-id "white/production/database" \
   --region "eu-north-1" \
@@ -14,4 +17,6 @@ DATABASE_URL=$(python3 -c \
 export DATABASE_URL
 
 cd /opt/white
-docker compose up -d
+
+docker compose pull backend
+docker compose up -d --no-deps backend
