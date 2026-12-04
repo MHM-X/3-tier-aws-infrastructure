@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 
-IMAGE_TAG="${1:-v1}"
+IMAGE_TAG="${1:-latest}"
 export IMAGE_TAG
 
 SECRET_JSON=$(aws secretsmanager get-secret-value \
