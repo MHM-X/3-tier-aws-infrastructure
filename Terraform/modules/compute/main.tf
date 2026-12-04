@@ -136,7 +136,7 @@ resource "aws_autoscaling_group" "backend" {
   }
 
   depends_on = [
-    aws_iam_role_policy.read_database_secret
+    aws_iam_role_policy.read_database_secret,
     aws_iam_role_policy_attachment.ssm
   ]
 }

@@ -58,7 +58,7 @@ module "database" {
 }
 
 
-
+/*
 module "dns" {
   source = "../../modules/dns"
 
@@ -66,4 +66,4 @@ module "dns" {
 
   alb_dns_name = "white-production-alb-756077367.eu-north-1.elb.amazonaws.com"
 }
-
+*/
