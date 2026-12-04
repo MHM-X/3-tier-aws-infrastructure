@@ -47,6 +47,12 @@ resource "aws_iam_role_policy" "read_database_secret" {
   })
 }
 
+resource "aws_iam_role_policy_attachment" "ssm" {
+  role = aws_iam_role.backend.name
+
+  policy_arn = "arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore"
+}
+
 resource "aws_iam_instance_profile" "backend" {
   name = "white-${var.environment}-backend-profile"
   role = aws_iam_role.backend.name
@@ -131,5 +137,6 @@ resource "aws_autoscaling_group" "backend" {
 
   depends_on = [
     aws_iam_role_policy.read_database_secret
+    aws_iam_role_policy_attachment.ssm
   ]
 }
