@@ -63,7 +63,7 @@ build {
 
   provisioner "ansible" {
     # Replace this with the actual path to your Ansible playbook.
-    playbook_file = "/mnt/c/Users/LENOVO/ansible/playbook.yml"
+    playbook_file = "/mnt/c/Users/LENOVO/3-tier-aws-infrastructure/ansible/playbook.yml"
 
     user = "ubuntu"
 
