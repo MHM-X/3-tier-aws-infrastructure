@@ -18,5 +18,5 @@ export DATABASE_URL
 
 cd /opt/white
 
-docker compose pull backend
-docker compose up -d --no-deps backend
+docker compose pull backend nginx
+docker compose up -d
