@@ -8,3 +8,4 @@
     - docker
     - aws_cli
     - backend
+    - cloudwatch_agent

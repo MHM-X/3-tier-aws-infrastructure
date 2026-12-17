@@ -1,9 +1,17 @@
+
 services:
   backend:
     image: mahmoudeng/white-backend:${IMAGE_TAG:-latest}
     restart: unless-stopped
     environment:
       DATABASE_URL: ${DATABASE_URL:?DATABASE_URL must be provided at runtime}
+    logging:
+      driver: awslogs
+      options:
+        awslogs-region: eu-north-1
+        awslogs-group: /white/production/backend
+        awslogs-create-group: "true"
+        tag: "{{.Name}}-{{.ID}}"
     networks:
       - white-network
 
@@ -14,6 +22,13 @@ services:
       - "80:80"
     depends_on:
       - backend
+    logging:
+      driver: awslogs
+      options:
+        awslogs-region: eu-north-1
+        awslogs-group: /white/production/nginx
+        awslogs-create-group: "true"
+        tag: "{{.Name}}-{{.ID}}"
     networks:
       - white-network
 
