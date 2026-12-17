@@ -111,7 +111,7 @@ GitHub Actions ties everything together. When a change is made to the **backend 
 
 So going from a code change to updated, running containers needs no manual steps.
 
-[![View Workflows](https://img.shields.io/badge/View%20Workflows-0969da?style=flat)](./.github/workflows)
+[![View Workflows](https://img.shields.io/badge/View%20Workflows-0969da?style=flat)](https://github.com/MHM-X/flask-server/blob/main/.github/workflows/backend-cicd.yml)
 
 ### 05 · Observability & Monitoring: Amazon CloudWatch
 
